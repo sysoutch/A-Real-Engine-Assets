@@ -1,0 +1,13 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Melt Gun in hand"),
+            components: {
+                "MeshRenderer": (mesh: "heat beam", material: "heat beam"),
+                "MeltWeapon": (),
+                "Scripts": [(file: "library/melt-gun/gun.lua")],
+            },
+        ),
+    ],
+)

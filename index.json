@@ -2405,6 +2405,75 @@
       ]
     },
     {
+      "id": "melt-gun",
+      "card": {
+        "name": "Melt Gun",
+        "about": "Rock glows, runs down and gets holes to walk through. Take the gun from its stand: heat beam, laser, plasma or thermite. Works in both camera views, with mouse, gamepad and fingers.",
+        "kind": "Systems",
+        "tags": [
+          "gun",
+          "weapon",
+          "melt",
+          "laser",
+          "plasma",
+          "destruction",
+          "shooter",
+          "rock"
+        ],
+        "author": "A Real Engine",
+        "license": "CC0-1.0",
+        "code_license": "MIT",
+        "version": 1,
+        "engine": "0.5.0",
+        "main": "melt-gun.prefab.ron",
+        "needs": []
+      },
+      "files": [
+        {
+          "path": "gun.lua",
+          "bytes": 5069,
+          "sha256": "2ad7eb5417d17ea4aebb9e6d6964c92fa5c7b6b455c836446ffed19babf32c3b"
+        },
+        {
+          "path": "gun.prefab.ron",
+          "bytes": 324,
+          "sha256": "26546529debe6acc827adfbfce987c6f65e1507591a14007a7188f6b82bfe021"
+        },
+        {
+          "path": "melt-gun.prefab.ron",
+          "bytes": 1875,
+          "sha256": "cd050bba89c78e1d278f2c5f2968bf8c94ef43fa2b126259b57ab28200e24af6"
+        },
+        {
+          "path": "screen.prefab.ron",
+          "bytes": 4304,
+          "sha256": "6df11898a4c561e10bf044db141ecdbc4362a60b7b57595c0fadf6b16b27599d"
+        },
+        {
+          "path": "stand.lua",
+          "bytes": 1067,
+          "sha256": "83ddd4a424fc7a0b4daff4e095a5d0c03ddeba5c088253597307584d16649abb"
+        },
+        {
+          "path": "taken.wav",
+          "bytes": 41938,
+          "sha256": "db874b7ffc7b2853d5acf04d6ff84cb6054297e502051a92575a0e6288a74f3e"
+        }
+      ],
+      "pictures": [
+        {
+          "path": "stylized.jpg",
+          "bytes": 17670,
+          "sha256": "e88ee910125c0bb55ee05e1cdc3b0194130e2c4440029bbfc9569b816ca3271d"
+        },
+        {
+          "path": "low_poly.jpg",
+          "bytes": 15640,
+          "sha256": "c2031b3b7331ea027aed994a9408f33c3557c2711e6ba71dbbfd57d47da75d3b"
+        }
+      ]
+    },
+    {
       "id": "metal-drum",
       "card": {
         "name": "Metal drum",

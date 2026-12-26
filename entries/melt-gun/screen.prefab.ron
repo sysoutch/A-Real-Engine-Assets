@@ -1,0 +1,124 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Melt Gun screen"),
+            components: {
+                "UiElement": (fill: (1, 1)),
+            },
+        ),
+        (
+            name: Some("Crosshair"),
+            parent: Some(0),
+            components: {
+                "UiElement": (anchor: Center),
+                "UiIcon": (name: "plus", size: 22, outline: 2),
+            },
+        ),
+        (
+            name: Some("Way"),
+            parent: Some(0),
+            components: {
+                "UiElement": (anchor: Bottom, position: (0, -84)),
+                "UiText": (text: "Heat beam", size: 20, outline: 2),
+            },
+        ),
+        (
+            name: Some("Ways"),
+            parent: Some(0),
+            components: {
+                "UiElement": (anchor: Bottom, position: (0, -16)),
+                "UiList": (direction: Right, gap: 8),
+            },
+        ),
+        (
+            name: Some("Way 1"),
+            parent: Some(3),
+            components: {
+                "UiElement": (size: (60, 60)),
+                "UiPanel": (color: (0.02, 0.03, 0.05, 0.55), corner: 16, border: 2, border_color: (0.4, 0.7, 1, 1)),
+                "UiIcon": (name: "fire", filled: true, size: 28, color: (0.4, 0.7, 1, 1)),
+                "UiButton": (keyboard: false),
+            },
+        ),
+        (
+            name: Some("Key"),
+            parent: Some(4),
+            components: {
+                "UiElement": (anchor: TopLeft, position: (7, 3)),
+                "UiText": (text: "1", size: 13, color: (0.75, 0.8, 0.88, 1)),
+            },
+        ),
+        (
+            name: Some("Way 2"),
+            parent: Some(3),
+            components: {
+                "UiElement": (size: (60, 60)),
+                "UiPanel": (color: (0.02, 0.03, 0.05, 0.55), corner: 16, border: 2, border_color: (1, 0.28, 0.22, 1)),
+                "UiIcon": (name: "line-segment", filled: true, size: 28, color: (1, 0.28, 0.22, 1)),
+                "UiButton": (keyboard: false),
+            },
+        ),
+        (
+            name: Some("Key"),
+            parent: Some(6),
+            components: {
+                "UiElement": (anchor: TopLeft, position: (7, 3)),
+                "UiText": (text: "2", size: 13, color: (0.75, 0.8, 0.88, 1)),
+            },
+        ),
+        (
+            name: Some("Way 3"),
+            parent: Some(3),
+            components: {
+                "UiElement": (size: (60, 60)),
+                "UiPanel": (color: (0.02, 0.03, 0.05, 0.55), corner: 16, border: 2, border_color: (0.62, 0.45, 1, 1)),
+                "UiIcon": (name: "atom", filled: true, size: 28, color: (0.62, 0.45, 1, 1)),
+                "UiButton": (keyboard: false),
+            },
+        ),
+        (
+            name: Some("Key"),
+            parent: Some(8),
+            components: {
+                "UiElement": (anchor: TopLeft, position: (7, 3)),
+                "UiText": (text: "3", size: 13, color: (0.75, 0.8, 0.88, 1)),
+            },
+        ),
+        (
+            name: Some("Way 4"),
+            parent: Some(3),
+            components: {
+                "UiElement": (size: (60, 60)),
+                "UiPanel": (color: (0.02, 0.03, 0.05, 0.55), corner: 16, border: 2, border_color: (1, 0.6, 0.2, 1)),
+                "UiIcon": (name: "bomb", filled: true, size: 28, color: (1, 0.6, 0.2, 1)),
+                "UiButton": (keyboard: false),
+            },
+        ),
+        (
+            name: Some("Key"),
+            parent: Some(10),
+            components: {
+                "UiElement": (anchor: TopLeft, position: (7, 3)),
+                "UiText": (text: "4", size: 13, color: (0.75, 0.8, 0.88, 1)),
+            },
+        ),
+        (
+            name: Some("Touch"),
+            parent: Some(0),
+            components: {
+                "UiElement": (fill: (1, 1), visible: false),
+            },
+        ),
+        (
+            name: Some("Melt fire"),
+            parent: Some(12),
+            components: {
+                "UiElement": (anchor: Right, position: (-28, 0), size: (112, 112)),
+                "UiPanel": (color: (0.02, 0.03, 0.05, 0.55), corner: 56),
+                "UiIcon": (name: "fire", filled: true, size: 50),
+                "UiButton": (keyboard: false),
+            },
+        ),
+    ],
+)

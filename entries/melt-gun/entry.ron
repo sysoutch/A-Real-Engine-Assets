@@ -1,0 +1,11 @@
+(
+    name: "Melt Gun",
+    about: "Rock glows, runs down and gets holes to walk through. Take the gun from its stand: heat beam, laser, plasma or thermite. Works in both camera views, with mouse, gamepad and fingers.",
+    kind: Systems,
+    tags: ["gun", "weapon", "melt", "laser", "plasma", "destruction", "shooter", "rock"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "melt-gun.prefab.ron",
+)
