@@ -1,0 +1,12 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Farmer"),
+            components: {
+                "Figure": (hair: Tail, hat: Straw, hat_color: (0.80, 0.56, 0.20), color: (0.24, 0.10, 0.055), hair_color: (0.012, 0.009, 0.010), shirt: (0.80, 0.70, 0.50), sleeves: true, vest: true, bag: Satchel, width: 0.95),
+                "AnimationPlayer": (model: "Person", clip: "Idle"),
+            },
+        ),
+    ],
+)

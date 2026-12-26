@@ -1,0 +1,11 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Snowy fir"),
+            components: {
+                "Plant": (kind: Fir, seed: 2, snow: 0.75),
+            },
+        ),
+    ],
+)

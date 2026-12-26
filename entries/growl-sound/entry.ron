@@ -1,0 +1,11 @@
+(
+    name: "Growl",
+    about: "Something wakes up in the dark.",
+    kind: Sounds,
+    tags: ["monster", "enemy"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "growl.wav",
+)

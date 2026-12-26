@@ -1,0 +1,11 @@
+(
+    name: "Pickup",
+    about: "An open bed for loads.",
+    kind: Vehicles,
+    tags: ["truck", "farm", "car", "road"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "pickup-truck.prefab.ron",
+)

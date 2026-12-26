@@ -1,0 +1,11 @@
+(
+    name: "Ruin",
+    about: "A broken pillar with moss and fallen stones.",
+    kind: Things,
+    tags: ["temple", "pillar", "stone", "old"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "ruin.prefab.ron",
+)

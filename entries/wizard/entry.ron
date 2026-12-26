@@ -1,0 +1,11 @@
+(
+    name: "Wizard",
+    about: "Long hair and a pointed hat. Knows how to walk, run, jump, wave, swim and climb.",
+    kind: Figures,
+    tags: ["person", "people", "animated", "magic", "fantasy"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "wizard.prefab.ron",
+)

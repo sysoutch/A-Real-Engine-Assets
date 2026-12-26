@@ -1,0 +1,16 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Falling leaves"),
+        ),
+        (
+            name: Some("Particles"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0, 4, 0)),
+                "ParticleEmitter": (settings: (rate: 9, prewarm: 9, max_particles: 90, shape: Box(size: (7, 1, 7)), lifetime: (min: 5, max: 7), speed: (min: 0, max: 0.2), drag: 1.5, wind: (0.5, -0.8, 0.2), turbulence: 1.4, turbulence_size: 2, size: (min: 0.1, max: 0.18), rotation: (min: 0, max: 6.28), spin: (min: -2.5, max: 2.5), picture: Paper, mirror: true, color: [(0, (0.75, 0.24, 0.03, 0)), (0.1, (0.75, 0.24, 0.03, 1)), (0.9, (0.62, 0.32, 0.04, 1)), (1, (0.62, 0.32, 0.04, 0))])),
+            },
+        ),
+    ],
+)

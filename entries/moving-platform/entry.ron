@@ -1,0 +1,11 @@
+(
+    name: "Moving platform",
+    about: "Goes back and forth between two places and takes along who stands on it. Set the way, the seconds and the pause.",
+    kind: Play,
+    tags: ["platform", "lift", "elevator", "platformer"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "moving-platform.prefab.ron",
+)

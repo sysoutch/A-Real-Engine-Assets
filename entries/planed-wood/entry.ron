@@ -1,0 +1,11 @@
+(
+    name: "Planed wood",
+    about: "Grain and rings on every side.",
+    kind: Materials,
+    tags: ["wood", "board", "furniture"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "planed-wood.material.ron",
+)

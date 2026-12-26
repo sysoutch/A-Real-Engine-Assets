@@ -1,0 +1,11 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Mossy rock"),
+            components: {
+                "Prop": (kind: Rock, seed: 4, top: Moss, moss: 0.9, size: (2, 1.2, 1.7)),
+            },
+        ),
+    ],
+)

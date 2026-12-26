@@ -1,0 +1,11 @@
+(
+    name: "Step",
+    about: "One foot on hard ground.",
+    kind: Sounds,
+    tags: ["foot", "walk"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "step.wav",
+)

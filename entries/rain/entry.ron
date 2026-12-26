@@ -1,0 +1,11 @@
+(
+    name: "Rain",
+    about: "Falls over an area of twelve meters.",
+    kind: Effects,
+    tags: ["particles", "weather", "storm", "water"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "rain.prefab.ron",
+)

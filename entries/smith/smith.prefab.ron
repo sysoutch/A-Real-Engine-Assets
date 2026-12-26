@@ -1,0 +1,12 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Smith"),
+            components: {
+                "Figure": (hair: None, hat: None, color: (0.24, 0.10, 0.055), shirt: (0.60, 0.05, 0.04), sleeves: false, width: 1.35),
+                "AnimationPlayer": (model: "Person", clip: "Idle"),
+            },
+        ),
+    ],
+)

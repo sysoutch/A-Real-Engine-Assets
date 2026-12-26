@@ -1,0 +1,11 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Sloop"),
+            components: {
+                "Ship": (pirate: false, seed: 2, length: 9.0, width: 3.0, masts: 1, cannons: 0, accent: (0.75, 0.75, 0.72)),
+            },
+        ),
+    ],
+)

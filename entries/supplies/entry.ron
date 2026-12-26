@@ -1,0 +1,11 @@
+(
+    name: "Pile of supplies",
+    about: "Crates and barrels, as they stand in a harbor.",
+    kind: Things,
+    tags: ["harbor", "camp", "cargo", "crate", "barrel"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "supplies.prefab.ron",
+)

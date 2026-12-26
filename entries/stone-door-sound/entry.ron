@@ -1,0 +1,11 @@
+(
+    name: "Stone door",
+    about: "A heavy slab grinds aside.",
+    kind: Sounds,
+    tags: ["door", "stone", "dungeon"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "stone-door.wav",
+)

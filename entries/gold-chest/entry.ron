@@ -1,0 +1,11 @@
+(
+    name: "Chest full of gold",
+    about: "Open, and full to the edge.",
+    kind: Things,
+    tags: ["treasure", "gold", "loot"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "gold-chest.prefab.ron",
+)

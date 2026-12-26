@@ -1,0 +1,11 @@
+(
+    name: "Deep mine",
+    about: "Dark synthwave for caves and riddles.",
+    kind: Music,
+    tags: ["song", "dark", "synthwave", "loop"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "deep-mine.ogg",
+)

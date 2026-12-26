@@ -1,0 +1,19 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Treasure chest"),
+            components: {
+                "Prop": (kind: Chest, filled: true, open: 0.55),
+            },
+        ),
+        (
+            name: Some("Area"),
+            parent: Some(0),
+            components: {
+                "Collider": (shape: Box(size: (3, 2, 3)), offset: (0, 1, 0), sensor: true),
+                "Scripts": [(file: "library/treasure-chest/chest.lua")],
+            },
+        ),
+    ],
+)

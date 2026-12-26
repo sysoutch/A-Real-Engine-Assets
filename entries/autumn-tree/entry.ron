@@ -1,0 +1,11 @@
+(
+    name: "Autumn tree",
+    about: "Orange leaves.",
+    kind: Nature,
+    tags: ["plant", "tree", "forest", "fall"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "autumn-tree.prefab.ron",
+)

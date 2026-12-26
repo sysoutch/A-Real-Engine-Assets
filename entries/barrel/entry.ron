@@ -1,0 +1,11 @@
+(
+    name: "Barrel",
+    about: "Wood with iron hoops.",
+    kind: Things,
+    tags: ["wood", "cask", "tavern"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "barrel.prefab.ron",
+)

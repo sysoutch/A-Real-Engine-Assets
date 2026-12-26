@@ -1,0 +1,11 @@
+(
+    name: "Won",
+    about: "A short tune for a finished level.",
+    kind: Sounds,
+    tags: ["level", "tune", "end"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "win.wav",
+)

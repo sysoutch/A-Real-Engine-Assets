@@ -1,0 +1,11 @@
+(
+    name: "Spring cushion",
+    about: "Throws whoever steps on it high into the air. Set the speed.",
+    kind: Play,
+    tags: ["spring", "jump", "bounce", "trampoline", "platformer"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "spring.prefab.ron",
+)

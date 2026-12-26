@@ -1,0 +1,19 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Locked door"),
+            components: {
+                "Prop": (kind: Door, open: 0),
+            },
+        ),
+        (
+            name: Some("Area"),
+            parent: Some(0),
+            components: {
+                "Collider": (shape: Box(size: (3, 2.4, 3.6)), offset: (0, 1.2, 0), sensor: true),
+                "Scripts": [(file: "library/locked-door/door.lua")],
+            },
+        ),
+    ],
+)

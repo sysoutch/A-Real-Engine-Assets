@@ -1,0 +1,11 @@
+(
+    name: "Spike trap",
+    about: "Spikes come out of the ground and go back in. Who touches them is thrown back, and its scripts get `hurt`.",
+    kind: Play,
+    tags: ["trap", "spikes", "danger", "dungeon"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "spike-trap.prefab.ron",
+)

@@ -1,0 +1,11 @@
+(
+    name: "Hologram",
+    about: "A thing of light with lines that run over it.",
+    kind: Materials,
+    tags: ["light", "future", "ghost"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "hologram.material.ron",
+)

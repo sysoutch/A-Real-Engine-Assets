@@ -1,0 +1,11 @@
+(
+    name: "Old crate",
+    about: "Worn boards, rust and a few holes.",
+    kind: Things,
+    tags: ["box", "wood", "ruin", "broken"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "old-crate.prefab.ron",
+)

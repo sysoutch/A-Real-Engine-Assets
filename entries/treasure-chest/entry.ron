@@ -1,0 +1,12 @@
+(
+    name: "Treasure chest",
+    about: "Opens once when the player comes near, and coins come out. Any other prefab can be in it.",
+    kind: Play,
+    tags: ["chest", "treasure", "gold", "loot", "box"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "treasure-chest.prefab.ron",
+    needs: ["coin"],
+)

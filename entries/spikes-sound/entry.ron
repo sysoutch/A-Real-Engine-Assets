@@ -1,0 +1,11 @@
+(
+    name: "Spikes",
+    about: "Metal comes out of the ground.",
+    kind: Sounds,
+    tags: ["trap", "metal"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "spikes.wav",
+)

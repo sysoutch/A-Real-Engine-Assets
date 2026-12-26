@@ -1,0 +1,11 @@
+(
+    name: "Metal drum",
+    about: "Painted metal with ribs and some rust.",
+    kind: Things,
+    tags: ["oil", "factory", "barrel"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "metal-drum.prefab.ron",
+)

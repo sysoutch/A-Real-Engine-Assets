@@ -1,0 +1,11 @@
+(
+    name: "Clay",
+    about: "Dull and warm, for pots and walls.",
+    kind: Materials,
+    tags: ["earth", "wall"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "clay.material.ron",
+)

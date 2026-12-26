@@ -1,0 +1,11 @@
+(
+    name: "Tick",
+    about: "For buttons and choices.",
+    kind: Sounds,
+    tags: ["button", "interface", "click"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "tick.wav",
+)

@@ -1,0 +1,16 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Snowfall"),
+        ),
+        (
+            name: Some("Particles"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0, 6, 0)),
+                "ParticleEmitter": (settings: (rate: 90, prewarm: 8, max_particles: 900, shape: Box(size: (12, 0.5, 12)), lifetime: (min: 7, max: 9), speed: (min: 0, max: 0), drag: 2, wind: (0.25, -0.9, 0), turbulence: 0.7, turbulence_size: 2.5, size: (min: 0.05, max: 0.13), color: [(0, (0.9, 0.94, 1, 0)), (0.08, (0.9, 0.94, 1, 0.95)), (0.85, (0.9, 0.94, 1, 0.95)), (1, (0.9, 0.94, 1, 0))], soft: 0.1)),
+            },
+        ),
+    ],
+)

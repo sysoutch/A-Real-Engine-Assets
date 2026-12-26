@@ -1,0 +1,11 @@
+(
+    name: "Pixel run",
+    about: "Quick chiptune for small heroes.",
+    kind: Music,
+    tags: ["song", "chiptune", "retro", "fast", "loop"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "pixel-run.ogg",
+)

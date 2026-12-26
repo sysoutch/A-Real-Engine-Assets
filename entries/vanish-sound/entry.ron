@@ -1,0 +1,11 @@
+(
+    name: "Vanish",
+    about: "Falls away into nothing.",
+    kind: Sounds,
+    tags: ["magic", "ghost", "gone"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "vanish.wav",
+)

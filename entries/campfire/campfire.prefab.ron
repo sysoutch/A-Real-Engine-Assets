@@ -1,0 +1,137 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Campfire"),
+        ),
+        (
+            name: Some("Stone"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0.72, -0.02, 0.0)),
+                "Prop": (kind: Rock, seed: 2, size: (0.34, 0.24, 0.3), solid: false),
+            },
+        ),
+        (
+            name: Some("Stone"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0.552, -0.02, 0.463)),
+                "Prop": (kind: Rock, seed: 3, size: (0.34, 0.24, 0.3), solid: false),
+            },
+        ),
+        (
+            name: Some("Stone"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0.125, -0.02, 0.709)),
+                "Prop": (kind: Rock, seed: 4, size: (0.34, 0.24, 0.3), solid: false),
+            },
+        ),
+        (
+            name: Some("Stone"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (-0.36, -0.02, 0.624)),
+                "Prop": (kind: Rock, seed: 5, size: (0.34, 0.24, 0.3), solid: false),
+            },
+        ),
+        (
+            name: Some("Stone"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (-0.677, -0.02, 0.246)),
+                "Prop": (kind: Rock, seed: 6, size: (0.34, 0.24, 0.3), solid: false),
+            },
+        ),
+        (
+            name: Some("Stone"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (-0.677, -0.02, -0.246)),
+                "Prop": (kind: Rock, seed: 7, size: (0.34, 0.24, 0.3), solid: false),
+            },
+        ),
+        (
+            name: Some("Stone"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (-0.36, -0.02, -0.624)),
+                "Prop": (kind: Rock, seed: 8, size: (0.34, 0.24, 0.3), solid: false),
+            },
+        ),
+        (
+            name: Some("Stone"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0.125, -0.02, -0.709)),
+                "Prop": (kind: Rock, seed: 9, size: (0.34, 0.24, 0.3), solid: false),
+            },
+        ),
+        (
+            name: Some("Stone"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0.552, -0.02, -0.463)),
+                "Prop": (kind: Rock, seed: 10, size: (0.34, 0.24, 0.3), solid: false),
+            },
+        ),
+        (
+            name: Some("Log"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0.0, 0.13, 0.22), rotation: (0.5446, 0, 0, 0.8387), scale: (0.13, 0.85, 0.13)),
+                "MeshRenderer": (mesh: "cylinder", material: "library/campfire/bark.material.ron"),
+            },
+        ),
+        (
+            name: Some("Log"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0.0, 0.13, -0.22), rotation: (-0.5446, 0, 0, 0.8387), scale: (0.13, 0.85, 0.13)),
+                "MeshRenderer": (mesh: "cylinder", material: "library/campfire/bark.material.ron"),
+            },
+        ),
+        (
+            name: Some("Log"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0.22, 0.13, 0.0), rotation: (0, 0, 0.5446, 0.8387), scale: (0.13, 0.85, 0.13)),
+                "MeshRenderer": (mesh: "cylinder", material: "library/campfire/bark.material.ron"),
+            },
+        ),
+        (
+            name: Some("Log"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (-0.22, 0.13, 0.0), rotation: (0, 0, -0.5446, 0.8387), scale: (0.13, 0.85, 0.13)),
+                "MeshRenderer": (mesh: "cylinder", material: "library/campfire/bark.material.ron"),
+            },
+        ),
+        (
+            name: Some("Flame"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0, 0.25, 0), scale: (0.85, 0.85, 0.85)),
+                "ParticleEmitter": (settings: (rate: 46, prewarm: 1.5, max_particles: 120, autoplay: true, shape: Cone(angle: 0.12, radius: 0.2), lifetime: (min: 0.45, max: 1.05), speed: (min: 0.7, max: 1.5), gravity: (0, 1.5, 0), drag: 0.8, turbulence: 0.9, turbulence_size: 0.8, size: (min: 0.65, max: 1.2), size_curve: [(0, 0.55), (0.25, 1), (1, 0.45)], color: [(0, (1, 0.57, 0.107, 0)), (0.12, (1, 0.448, 0.055, 0.6)), (0.45, (1, 0.147, 0.009, 0.5)), (0.8, (0.692, 0.022, 0.002, 0.22)), (1, (0.214, 0.004, 0.002, 0))], brightness: (min: 0.65, max: 1), rotation: (min: -0.28, max: 0.28), spin: (min: -0.5, max: 0.5), mirror: true, picture: Flame, blend: Additive, soft: 0.25)),
+            },
+        ),
+        (
+            name: Some("Sparks"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0, 0.5, 0)),
+                "ParticleEmitter": (settings: (rate: 12, prewarm: 3, max_particles: 70, shape: Cone(angle: 0.35, radius: 0.2), lifetime: (min: 1.2, max: 2.6), speed: (min: 0.6, max: 1.6), gravity: (0, 0.9, 0), drag: 0.9, turbulence: 2.4, turbulence_size: 0.9, size: (min: 0.02, max: 0.045), size_curve: [(0, 1), (0.7, 0.7), (1, 0)], color: [(0, (1, 0.7, 0.21, 1)), (0.4, (1, 0.21, 0.013, 1)), (1, (0.6, 0.013, 0.002, 0.6))], blend: Additive)),
+            },
+        ),
+        (
+            name: Some("Glow"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0, 1.1, 0)),
+                "PointLight": (color: (1, 0.5, 0.18), intensity: 18, range: 11),
+                "Scripts": [(file: "library/campfire/flicker.lua")],
+            },
+        ),
+    ],
+)

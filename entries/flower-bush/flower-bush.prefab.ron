@@ -1,0 +1,11 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Flowering bush"),
+            components: {
+                "Plant": (kind: Bush, seed: 5, blossoms: 0.8, blossom_color: (0.95, 0.9, 0.85)),
+            },
+        ),
+    ],
+)

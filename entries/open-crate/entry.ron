@@ -1,0 +1,11 @@
+(
+    name: "Open crate",
+    about: "A crate whose lid stands open.",
+    kind: Things,
+    tags: ["box", "wood"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "open-crate.prefab.ron",
+)

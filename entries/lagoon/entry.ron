@@ -1,0 +1,11 @@
+(
+    name: "Lagoon water",
+    about: "Turquoise, with small waves and foam at the shore.",
+    kind: Materials,
+    tags: ["water", "sea", "beach"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "lagoon.material.ron",
+)

@@ -1,0 +1,11 @@
+(
+    name: "Spiky ball",
+    about: "Hides behind an iron mask. Good for chasing the player.",
+    kind: Figures,
+    tags: ["enemy", "monster"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "spiky-ball.prefab.ron",
+)

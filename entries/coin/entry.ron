@@ -1,0 +1,11 @@
+(
+    name: "Coin",
+    about: "Turns until the player takes it, and counts. A text of the interface named Coins shows how many.",
+    kind: Play,
+    tags: ["coin", "gold", "pickup", "money", "points"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "coin.prefab.ron",
+)

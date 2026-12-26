@@ -1,0 +1,11 @@
+(
+    name: "Jet",
+    about: "Swept wings and an engine at the back.",
+    kind: Vehicles,
+    tags: ["fast", "plane", "airplane", "sky"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "jet.prefab.ron",
+)

@@ -1,0 +1,11 @@
+(
+    name: "Sports car",
+    about: "Low, wide and fast.",
+    kind: Vehicles,
+    tags: ["race", "car", "road"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "sports-car.prefab.ron",
+)

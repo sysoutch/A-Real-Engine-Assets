@@ -1,0 +1,11 @@
+(
+    name: "Smoke",
+    about: "A gray column that the wind bends.",
+    kind: Effects,
+    tags: ["particles", "fire", "chimney"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "smoke.prefab.ron",
+)

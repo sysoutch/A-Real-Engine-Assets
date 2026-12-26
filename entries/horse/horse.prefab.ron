@@ -1,0 +1,12 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Horse"),
+            components: {
+                "Figure": (kind: Horse, height: 2.3, color: (0.34, 0.13, 0.045), accent: (0.84, 0.80, 0.72), hair_color: (0.04, 0.02, 0.014), vest: false, vest_color: (0.26, 0.095, 0.035), scarf_color: (0.085, 0.13, 0.36)),
+                "AnimationPlayer": (model: "Horse", clip: "Graze"),
+            },
+        ),
+    ],
+)

@@ -1,0 +1,11 @@
+(
+    name: "Jetty",
+    about: "A walk of boards on posts, for the edge of a lake.",
+    kind: Things,
+    tags: ["water", "bridge", "harbor", "wood"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "jetty.prefab.ron",
+)

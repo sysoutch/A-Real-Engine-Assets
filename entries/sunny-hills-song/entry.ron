@@ -1,0 +1,11 @@
+(
+    name: "Sunny hills",
+    about: "Cheerful disco with a bouncing bass, made for a jump and run.",
+    kind: Music,
+    tags: ["song", "happy", "disco", "loop"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "sunny-hills.ogg",
+)

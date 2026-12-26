@@ -1,0 +1,11 @@
+(
+    name: "Wood breaks",
+    about: "Boards snap.",
+    kind: Sounds,
+    tags: ["break", "crate"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "wood.wav",
+)

@@ -1,0 +1,12 @@
+(
+    name: "Locked door",
+    about: "A door that opens for the player. While a key from the library is in the scene, it stays shut until someone takes the key.",
+    kind: Play,
+    tags: ["door", "key", "gate", "dungeon", "puzzle"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "locked-door.prefab.ron",
+    needs: ["key"],
+)

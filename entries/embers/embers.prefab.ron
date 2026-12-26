@@ -1,0 +1,11 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Embers"),
+            components: {
+                "ParticleEmitter": (settings: (rate: 12, prewarm: 3, max_particles: 70, shape: Cone(angle: 0.35, radius: 0.2), lifetime: (min: 1.2, max: 2.6), speed: (min: 0.6, max: 1.6), gravity: (0, 0.9, 0), drag: 0.9, turbulence: 2.4, turbulence_size: 0.9, size: (min: 0.02, max: 0.045), size_curve: [(0, 1), (0.7, 0.7), (1, 0)], color: [(0, (1, 0.7, 0.21, 1)), (0.4, (1, 0.21, 0.013, 1)), (1, (0.6, 0.013, 0.002, 0.6))], blend: Additive)),
+            },
+        ),
+    ],
+)

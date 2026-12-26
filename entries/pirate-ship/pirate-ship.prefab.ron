@@ -1,0 +1,11 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Pirate ship"),
+            components: {
+                "Ship": (),
+            },
+        ),
+    ],
+)

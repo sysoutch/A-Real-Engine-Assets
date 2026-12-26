@@ -1,0 +1,20 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Coin"),
+            components: {
+                "Collider": (shape: Box(size: (0.9, 1.2, 0.9)), offset: (0, 0.8, 0), sensor: true),
+                "Scripts": [(file: "library/coin/coin.lua")],
+            },
+        ),
+        (
+            name: Some("Gold"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0, 0.8, 0)),
+                "Prop": (kind: Coin, solid: false),
+            },
+        ),
+    ],
+)

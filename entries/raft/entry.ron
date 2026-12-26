@@ -1,0 +1,11 @@
+(
+    name: "Raft",
+    about: "Logs tied together, to float on water.",
+    kind: Things,
+    tags: ["boat", "water", "wood"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "raft.prefab.ron",
+)

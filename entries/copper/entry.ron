@@ -1,0 +1,11 @@
+(
+    name: "Copper",
+    about: "Warm metal with a soft shine.",
+    kind: Materials,
+    tags: ["metal", "shiny"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "copper.material.ron",
+)

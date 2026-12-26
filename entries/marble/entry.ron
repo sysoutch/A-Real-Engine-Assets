@@ -1,0 +1,11 @@
+(
+    name: "Marble",
+    about: "White stone with gray veins.",
+    kind: Materials,
+    tags: ["stone", "floor", "temple"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "marble.material.ron",
+)

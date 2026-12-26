@@ -1,0 +1,11 @@
+(
+    name: "Cartoon",
+    about: "Two tones and a dark line around.",
+    kind: Materials,
+    tags: ["toon", "comic", "outline"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "cartoon.material.ron",
+)

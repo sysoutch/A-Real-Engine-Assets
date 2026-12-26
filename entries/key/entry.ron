@@ -1,0 +1,11 @@
+(
+    name: "Key",
+    about: "Floats and turns until the player takes it. A locked door from the library then opens.",
+    kind: Play,
+    tags: ["key", "door", "pickup", "puzzle"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "key.prefab.ron",
+)

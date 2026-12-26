@@ -1,0 +1,11 @@
+(
+    name: "Bare tree",
+    about: "An old trunk without a leaf.",
+    kind: Nature,
+    tags: ["tree", "dead", "swamp", "spooky"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "bare-tree.prefab.ron",
+)

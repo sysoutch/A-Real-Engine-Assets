@@ -1,0 +1,12 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Child"),
+            components: {
+                "Figure": (height: 1.2, head: 1.25, hair: Curly, hat: None, color: (0.88, 0.58, 0.44), hair_color: (0.72, 0.42, 0.10), shirt: (0.86, 0.52, 0.035), sleeves: false, scarf: true, scarf_color: (0.05, 0.22, 0.45), freckles: true),
+                "AnimationPlayer": (model: "Person", clip: "Idle"),
+            },
+        ),
+    ],
+)

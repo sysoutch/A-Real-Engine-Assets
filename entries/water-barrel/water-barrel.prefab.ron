@@ -1,0 +1,11 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Water barrel"),
+            components: {
+                "Prop": (kind: Barrel, seed: 5, open: 1, filled: true, moss: 0.4),
+            },
+        ),
+    ],
+)

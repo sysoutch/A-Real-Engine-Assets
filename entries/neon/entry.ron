@@ -1,0 +1,11 @@
+(
+    name: "Neon",
+    about: "Shines by itself. Change its color in the Inspector.",
+    kind: Materials,
+    tags: ["glow", "light", "city"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "neon.material.ron",
+)

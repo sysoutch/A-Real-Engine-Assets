@@ -1,0 +1,11 @@
+(
+    name: "Checkpoint",
+    about: "A fire bowl that lights up when the player comes near. Who falls off the world comes back to the last one.",
+    kind: Play,
+    tags: ["checkpoint", "save", "fire", "respawn"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "checkpoint.prefab.ron",
+)

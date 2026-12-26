@@ -1,0 +1,11 @@
+(
+    name: "Grass platform",
+    about: "Bricks with thick grass and flowers.",
+    kind: Things,
+    tags: ["platform", "ground", "platformer"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "grass-platform.prefab.ron",
+)

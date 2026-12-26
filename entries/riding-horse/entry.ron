@@ -1,0 +1,11 @@
+(
+    name: "Horse to ride",
+    about: "With saddle and reins. A script lets the player get on: `player:ride(horse)`.",
+    kind: Figures,
+    tags: ["animal", "ride", "mount", "animated"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "riding-horse.prefab.ron",
+)

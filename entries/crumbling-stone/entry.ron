@@ -1,0 +1,11 @@
+(
+    name: "Crumbling stone",
+    about: "Shakes when someone steps on it, falls, and is back after a while.",
+    kind: Play,
+    tags: ["platform", "trap", "platformer", "stone"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "crumbling-stone.prefab.ron",
+)

@@ -1,0 +1,11 @@
+(
+    name: "Sparks",
+    about: "A fountain of hot metal, as from a grinder.",
+    kind: Effects,
+    tags: ["particles", "metal", "electric"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "sparks.prefab.ron",
+)

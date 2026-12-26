@@ -1,0 +1,11 @@
+(
+    name: "Brushed steel",
+    about: "Gray metal for machines.",
+    kind: Materials,
+    tags: ["metal", "iron", "machine"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "steel.material.ron",
+)

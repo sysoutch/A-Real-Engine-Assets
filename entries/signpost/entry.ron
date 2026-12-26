@@ -1,0 +1,11 @@
+(
+    name: "Signpost",
+    about: "Two boards that show the way, on a post.",
+    kind: Things,
+    tags: ["sign", "way", "village", "wood"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "signpost.prefab.ron",
+)

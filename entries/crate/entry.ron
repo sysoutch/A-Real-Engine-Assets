@@ -1,0 +1,11 @@
+(
+    name: "Crate",
+    about: "A wooden crate with metal corners.",
+    kind: Things,
+    tags: ["box", "wood", "cargo"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "crate.prefab.ron",
+)

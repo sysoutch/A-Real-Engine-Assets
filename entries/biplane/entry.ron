@@ -1,0 +1,11 @@
+(
+    name: "Biplane",
+    about: "Two wings above each other.",
+    kind: Vehicles,
+    tags: ["old", "plane", "airplane", "sky"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "biplane.prefab.ron",
+)

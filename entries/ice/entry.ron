@@ -1,0 +1,11 @@
+(
+    name: "Ice",
+    about: "Clear and blue, with a little snow.",
+    kind: Materials,
+    tags: ["winter", "frozen", "cold"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "ice.material.ron",
+)

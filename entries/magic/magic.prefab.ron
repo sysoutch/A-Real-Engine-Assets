@@ -1,0 +1,16 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Magic ring"),
+        ),
+        (
+            name: Some("Particles"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0, 0.05, 0)),
+                "ParticleEmitter": (settings: (rate: 60, prewarm: 2, max_particles: 200, shape: Circle(radius: 0.7), from_edge: true, space: Local, lifetime: (min: 1.2, max: 2.2), speed: (min: -0.3, max: 0.1), gravity: (0, 0.7, 0), drag: 0.5, turbulence: 0.9, size: (min: 0.18, max: 0.48), size_curve: [(0, 0), (0.2, 1), (0.6, 0.7), (1, 0)], picture: Star, color: [(0, (0.17, 0.89, 1, 1)), (0.4, (0.17, 0.26, 1, 1)), (1, (0.69, 0.05, 1, 0.6))], blend: Additive)),
+            },
+        ),
+    ],
+)

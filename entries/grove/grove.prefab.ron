@@ -1,0 +1,48 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Small wood"),
+        ),
+        (
+            name: Some("Fir"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (-1.6, 0, 1.2)),
+                "Plant": (kind: Fir, seed: 3),
+            },
+        ),
+        (
+            name: Some("Small fir"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (-3, 0, -0.7)),
+                "Plant": (kind: Fir, seed: 6, height: 3.2, width: 1.9),
+            },
+        ),
+        (
+            name: Some("Tree"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (1.9, 0, 0.7)),
+                "Plant": (kind: Leafy, seed: 3),
+            },
+        ),
+        (
+            name: Some("Bush"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0.2, 0, -1.4)),
+                "Plant": (kind: Bush, seed: 2),
+            },
+        ),
+        (
+            name: Some("Rock"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (1.7, 0, -1.6)),
+                "Prop": (kind: Rock, seed: 4, size: (1.1, 0.7, 0.9), top: Moss),
+            },
+        ),
+    ],
+)

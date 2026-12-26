@@ -1,0 +1,11 @@
+(
+    name: "Portal",
+    about: "Brings the player to another object, such as a second portal, or into another scene.",
+    kind: Play,
+    tags: ["portal", "teleport", "magic", "door", "gate"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "portal.prefab.ron",
+)

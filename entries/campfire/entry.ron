@@ -1,0 +1,11 @@
+(
+    name: "Campfire",
+    about: "Logs in a ring of stones, with flames, sparks and a light that flickers.",
+    kind: Things,
+    tags: ["fire", "camp", "light", "night"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "campfire.prefab.ron",
+)

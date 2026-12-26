@@ -1,0 +1,11 @@
+(
+    name: "Sailing ship",
+    about: "Blue stripes and white sails.",
+    kind: Vehicles,
+    tags: ["ship", "boat", "sea", "sail"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "sailing-ship.prefab.ron",
+)

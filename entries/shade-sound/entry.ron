@@ -1,0 +1,11 @@
+(
+    name: "Whisper",
+    about: "Air that trembles. For ghosts.",
+    kind: Sounds,
+    tags: ["ghost", "spooky"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "shade.wav",
+)

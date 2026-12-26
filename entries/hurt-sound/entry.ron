@@ -1,0 +1,11 @@
+(
+    name: "Hurt",
+    about: "Short and low, when the player is hit.",
+    kind: Sounds,
+    tags: ["hit", "damage"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "hurt.wav",
+)

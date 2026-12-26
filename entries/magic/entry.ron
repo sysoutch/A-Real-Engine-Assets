@@ -1,0 +1,11 @@
+(
+    name: "Magic ring",
+    about: "Stars that rise from a ring, for portals and pickups.",
+    kind: Effects,
+    tags: ["particles", "star", "portal"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "magic.prefab.ron",
+)

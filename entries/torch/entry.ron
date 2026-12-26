@@ -1,0 +1,11 @@
+(
+    name: "Torch",
+    about: "Burns and lights up what is around.",
+    kind: Things,
+    tags: ["fire", "light", "dungeon"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "torch.prefab.ron",
+)

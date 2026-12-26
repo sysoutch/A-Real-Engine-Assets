@@ -1,0 +1,11 @@
+(
+    name: "Falling leaves",
+    about: "Orange leaves that turn in the wind.",
+    kind: Effects,
+    tags: ["particles", "autumn", "fall", "tree", "weather"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "falling-leaves.prefab.ron",
+)

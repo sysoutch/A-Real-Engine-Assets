@@ -1,0 +1,11 @@
+(
+    name: "Chest",
+    about: "A chest with a round lid, without a script. To open it, set `open`.",
+    kind: Things,
+    tags: ["treasure", "box", "loot"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "chest.prefab.ron",
+)

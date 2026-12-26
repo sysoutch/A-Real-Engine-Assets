@@ -1,0 +1,16 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Rain"),
+        ),
+        (
+            name: Some("Particles"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0, 9, 0)),
+                "ParticleEmitter": (settings: (rate: 700, prewarm: 1.2, max_particles: 900, shape: Box(size: (12, 0.5, 12)), lifetime: (min: 0.75, max: 0.85), speed: (min: -12, max: -10.5), wind: (0, 0, 0), size: (min: 0.018, max: 0.032), stretch: 0.045, color: [(0, (0.6, 0.75, 0.91, 0.6)), (1, (0.6, 0.75, 0.91, 0.6))])),
+            },
+        ),
+    ],
+)

@@ -1,0 +1,11 @@
+(
+    name: "Group of rocks",
+    about: "Large and small ones, ready to fill a corner.",
+    kind: Nature,
+    tags: ["stone", "boulder"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "rocks.prefab.ron",
+)

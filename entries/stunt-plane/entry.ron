@@ -1,0 +1,11 @@
+(
+    name: "Stunt plane",
+    about: "Made for loops.",
+    kind: Vehicles,
+    tags: ["race", "plane", "airplane", "sky"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "stunt-plane.prefab.ron",
+)

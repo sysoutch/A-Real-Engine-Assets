@@ -1,0 +1,12 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Hiker"),
+            components: {
+                "Figure": (hair: Short, hat: None, shirt: (0.06, 0.26, 0.07), sleeves: true, bag: Backpack, bag_color: (0.33, 0.15, 0.055), boots: true, seed: 2),
+                "AnimationPlayer": (model: "Person", clip: "Idle"),
+            },
+        ),
+    ],
+)

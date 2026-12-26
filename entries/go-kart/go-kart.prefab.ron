@@ -1,0 +1,11 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Go-kart"),
+            components: {
+                "Car": (kind: Kart),
+            },
+        ),
+    ],
+)

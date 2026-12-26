@@ -1,0 +1,11 @@
+(
+    name: "Pirate ship",
+    about: "Black sails and cannons.",
+    kind: Vehicles,
+    tags: ["pirate", "ship", "boat", "sea", "sail"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "pirate-ship.prefab.ron",
+)

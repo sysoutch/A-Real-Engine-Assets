@@ -1,0 +1,11 @@
+(
+    name: "Evening lake",
+    about: "Calm chords and a slow beat, for looking around.",
+    kind: Music,
+    tags: ["song", "calm", "lofi", "loop"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "evening-lake.ogg",
+)

@@ -1,0 +1,12 @@
+(
+    name: "Lift",
+    about: "A stone slab that carries the player up and down again. Set how high it goes in `way`.",
+    kind: Play,
+    tags: ["platform", "lift", "elevator"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "lift.prefab.ron",
+    needs: ["moving-platform"],
+)

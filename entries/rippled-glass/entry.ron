@@ -1,0 +1,11 @@
+(
+    name: "Rippled glass",
+    about: "Green and uneven, like an old bottle.",
+    kind: Materials,
+    tags: ["window", "bottle", "bathroom"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "rippled-glass.material.ron",
+)

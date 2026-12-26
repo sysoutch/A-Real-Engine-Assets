@@ -1,0 +1,11 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Snow platform"),
+            components: {
+                "Prop": (kind: Block, size: (4, 1, 3), body: Stone, top: Snow, litter: Icicles, tufts: 0.8),
+            },
+        ),
+    ],
+)

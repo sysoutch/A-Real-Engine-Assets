@@ -1,0 +1,11 @@
+(
+    name: "Hiker",
+    about: "Boots and a backpack. Knows how to walk, run, jump, wave, swim and climb.",
+    kind: Figures,
+    tags: ["person", "people", "animated", "hero", "mountain"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "hiker.prefab.ron",
+)

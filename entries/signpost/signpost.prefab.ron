@@ -1,0 +1,67 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Signpost"),
+            components: {
+                "Collider": (shape: Capsule(radius: 0.12, height: 1.9), offset: (0, 0.95, 0)),
+            },
+        ),
+        (
+            name: Some("Post"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0, 0.95, 0), scale: (0.13, 1.9, 0.13)),
+                "MeshRenderer": (mesh: "cube", material: "library/signpost/wood.material.ron"),
+            },
+        ),
+        (
+            name: Some("Upper board"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0.22, 1.6, -0.09), rotation: (0, 0, 0.0349, 0.9994), scale: (1.05, 0.24, 0.05)),
+                "MeshRenderer": (mesh: "cube", material: "library/signpost/wood.material.ron"),
+            },
+        ),
+        (
+            name: Some("Upper tip"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0.745, 1.637, -0.09), rotation: (0, 0, 0.4147, 0.91), scale: (0.17, 0.17, 0.048)),
+                "MeshRenderer": (mesh: "cube", material: "library/signpost/wood.material.ron"),
+            },
+        ),
+        (
+            name: Some("Lower board"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (-0.2, 1.25, -0.09), rotation: (0, 0, 0.0262, 0.9997), scale: (0.95, 0.24, 0.05)),
+                "MeshRenderer": (mesh: "cube", material: "library/signpost/wood.material.ron"),
+            },
+        ),
+        (
+            name: Some("Lower tip"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (-0.675, 1.225, -0.09), rotation: (0, 0, 0.4067, 0.9135), scale: (0.17, 0.17, 0.048)),
+                "MeshRenderer": (mesh: "cube", material: "library/signpost/wood.material.ron"),
+            },
+        ),
+        (
+            name: Some("Stone"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0.12, 0.02, -0.1)),
+                "Prop": (kind: Rock, seed: 3, size: (0.35, 0.22, 0.3), solid: false),
+            },
+        ),
+        (
+            name: Some("Other stone"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (-0.14, 0.0, 0.05)),
+                "Prop": (kind: Rock, seed: 8, size: (0.28, 0.2, 0.3), solid: false),
+            },
+        ),
+    ],
+)

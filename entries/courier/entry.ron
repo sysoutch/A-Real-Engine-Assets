@@ -1,0 +1,11 @@
+(
+    name: "Courier",
+    about: "A cap, a blue jacket and a full bag. Knows how to walk, run, jump, wave, swim and climb.",
+    kind: Figures,
+    tags: ["person", "people", "animated", "city", "post"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "courier.prefab.ron",
+)

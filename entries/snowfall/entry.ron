@@ -1,0 +1,11 @@
+(
+    name: "Snowfall",
+    about: "Soft flakes that fall over an area of twelve meters.",
+    kind: Effects,
+    tags: ["particles", "winter", "weather", "snow"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "snowfall.prefab.ron",
+)

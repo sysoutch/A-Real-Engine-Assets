@@ -1,0 +1,11 @@
+(
+    name: "Domino",
+    about: "Put many in a row and push the first one.",
+    kind: Things,
+    tags: ["toy", "game", "physics"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "domino.prefab.ron",
+)

@@ -1,0 +1,11 @@
+(
+    name: "Small car",
+    about: "A short car for the city.",
+    kind: Vehicles,
+    tags: ["city", "car", "road"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "small-car.prefab.ron",
+)

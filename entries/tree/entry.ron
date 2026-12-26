@@ -1,0 +1,11 @@
+(
+    name: "Tree",
+    about: "A round crown of leaves.",
+    kind: Nature,
+    tags: ["plant", "tree", "forest", "summer"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "tree.prefab.ron",
+)

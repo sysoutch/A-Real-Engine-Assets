@@ -1,0 +1,11 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Old crate"),
+            components: {
+                "Prop": (kind: Crate, seed: 7, wear: 0.95, broken: 0.5, moss: 0.3),
+            },
+        ),
+    ],
+)

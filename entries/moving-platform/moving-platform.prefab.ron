@@ -1,0 +1,13 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Moving platform"),
+            components: {
+                "Prop": (kind: Block, size: (2.6, 0.4, 2.6), body: Wood, top: Planks, moss: 0),
+                "RigidBody": (kind: Kinematic),
+                "Scripts": [(file: "library/moving-platform/platform.lua")],
+            },
+        ),
+    ],
+)

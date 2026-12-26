@@ -1,0 +1,51 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Portal"),
+            components: {
+                "Collider": (shape: Box(size: (1.6, 2.2, 0.6)), offset: (0, 1.2, 0), sensor: true),
+                "Scripts": [(file: "library/portal/portal.lua")],
+            },
+        ),
+        (
+            name: Some("Frame"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0, 1.35, 0), scale: (2.3, 2.3, 2.6)),
+                "MeshRenderer": (mesh: "ring", material: "library/portal/stone.material.ron"),
+            },
+        ),
+        (
+            name: Some("Swirl"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0, 1.35, 0)),
+            },
+        ),
+        (
+            name: Some("Light"),
+            parent: Some(2),
+            components: {
+                "Transform": (rotation: (0.7071, 0, 0, 0.7071), scale: (2.2, 0.04, 2.2)),
+                "MeshRenderer": (mesh: "cylinder", material: "library/portal/light.material.ron"),
+            },
+        ),
+        (
+            name: Some("Glow"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0, 1.35, -0.6)),
+                "PointLight": (color: (0.35, 0.6, 1), intensity: 9, range: 6),
+            },
+        ),
+        (
+            name: Some("Step"),
+            parent: Some(0),
+            components: {
+                "Transform": (translation: (0, 0.06, 0), scale: (2.2, 0.12, 1.1)),
+                "MeshRenderer": (mesh: "cube", material: "library/portal/stone.material.ron"),
+            },
+        ),
+    ],
+)

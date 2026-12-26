@@ -1,0 +1,11 @@
+(
+    name: "Bush",
+    about: "Leaves from the ground up.",
+    kind: Nature,
+    tags: ["plant", "garden", "hedge"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.5.0",
+    main: "bush.prefab.ron",
+)
