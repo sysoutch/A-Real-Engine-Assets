@@ -1,0 +1,26 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Bolt"),
+            components: {
+                "PointLight": (color: (0.263, 0.101, 1), intensity: 5, range: 4),
+                "Scripts": [(file: "library/melt-gun/shot.lua")],
+            },
+        ),
+        (
+            name: Some("Glow"),
+            parent: Some(0),
+            components: {
+                "ParticleEmitter": (settings: (rate: 50, prewarm: 0.1, max_particles: 12, space: Local, lifetime: (min: 0.09, max: 0.09), speed: (min: 0, max: 0), size: (min: 0.336, max: 0.483), rotation: (min: 0, max: 6.283), color: [(0, (0.447, 0.326, 1, 0)), (0.3, (0.447, 0.326, 1, 0.5)), (1, (0.447, 0.326, 1, 0))], brightness: (min: 3, max: 3), blend: Additive)),
+            },
+        ),
+        (
+            name: Some("Trail"),
+            parent: Some(0),
+            components: {
+                "ParticleEmitter": (settings: (rate: 260, max_particles: 90, lifetime: (min: 0.14, max: 0.14), speed: (min: 0, max: 0), size: (min: 0.24, max: 0.24), size_curve: [(0, 1), (1, 0.1)], color: [(0, (0.263, 0.101, 1, 1)), (0.3, (0.263, 0.101, 1, 1)), (1, (0.263, 0.101, 1, 0))], blend: Additive)),
+            },
+        ),
+    ],
+)

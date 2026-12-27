@@ -1,17 +1,10 @@
 -- The gun turns and floats on its stand until someone takes it.
+local part = require("library/melt-gun/tools").part
+
 local Stand = {
 	who = "Player", -- who may take it
 	turn = 40, -- degrees per second
 }
-
--- The part of an object that has this name.
-local function part(object, name)
-	for _, child in ipairs(object.children) do
-		if child.name == name then
-			return child
-		end
-	end
-end
 
 function Stand:start()
 	self.shown = part(self.entity, "Shown gun")

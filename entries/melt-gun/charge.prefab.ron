@@ -1,0 +1,34 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Charge"),
+            components: {
+                "PointLight": (color: (1, 0.45, 0.17), intensity: 3, range: 3),
+                "Scripts": [(file: "library/melt-gun/shot.lua")],
+            },
+        ),
+        (
+            name: Some("Shell"),
+            parent: Some(0),
+            components: {
+                "Transform": (scale: (0.09, 0.07, 0.09)),
+                "MeshRenderer": (mesh: "cylinder", material: "library/melt-gun/charge.material.ron"),
+            },
+        ),
+        (
+            name: Some("Glow"),
+            parent: Some(0),
+            components: {
+                "ParticleEmitter": (settings: (rate: 50, prewarm: 0.1, max_particles: 12, space: Local, lifetime: (min: 0.09, max: 0.09), speed: (min: 0, max: 0), size: (min: 0.208, max: 0.299), rotation: (min: 0, max: 6.283), color: [(0, (1, 0.52, 0.13, 0)), (0.3, (1, 0.52, 0.13, 0.5)), (1, (1, 0.52, 0.13, 0))], brightness: (min: 2, max: 2), blend: Additive)),
+            },
+        ),
+        (
+            name: Some("Trail"),
+            parent: Some(0),
+            components: {
+                "ParticleEmitter": (settings: (rate: 260, max_particles: 90, lifetime: (min: 0.25, max: 0.25), speed: (min: 0, max: 0), size: (min: 0.09, max: 0.09), size_curve: [(0, 1), (1, 0.1)], color: [(0, (1, 0.21, 0.02, 1)), (0.3, (1, 0.21, 0.02, 1)), (1, (1, 0.21, 0.02, 0))], blend: Additive)),
+            },
+        ),
+    ],
+)

@@ -1,0 +1,12 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Flash"),
+            components: {
+                "PointLight": (color: (1, 1, 1), intensity: 5, range: 3),
+                "Scripts": [(file: "library/melt-gun/flash.lua")],
+            },
+        ),
+    ],
+)

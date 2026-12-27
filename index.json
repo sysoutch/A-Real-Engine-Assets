@@ -2423,26 +2423,151 @@
         "author": "A Real Engine",
         "license": "CC0-1.0",
         "code_license": "MIT",
-        "version": 1,
+        "version": 2,
         "engine": "0.5.0",
         "main": "melt-gun.prefab.ron",
         "needs": []
       },
       "files": [
         {
+          "path": "beam.glb",
+          "bytes": 5352,
+          "sha256": "3d1915cfd5603429118ce28a2944fc0b1818ac1cc958d3026a6d0433c82e2519"
+        },
+        {
+          "path": "beam.wgsl",
+          "bytes": 1510,
+          "sha256": "ce160b320d09b220f6dba9a8c84363e15d6ce9e0545fd7ca10bb2ecc46ec7540"
+        },
+        {
+          "path": "beam_core.material.ron",
+          "bytes": 126,
+          "sha256": "eab53fc5d43abdae3ee4483797993401005eb8d680050efbe04b999bae171176"
+        },
+        {
+          "path": "beam_halo.material.ron",
+          "bytes": 125,
+          "sha256": "4077d96e82f942364125235677603cc3b3f4b879ce96f25ffc475cdcea85c1ec"
+        },
+        {
+          "path": "blast.prefab.ron",
+          "bytes": 3160,
+          "sha256": "39917de90042b4453e86e852237f6182ce740f2425af18ef90dd313c6833790d"
+        },
+        {
+          "path": "bolt.prefab.ron",
+          "bytes": 1211,
+          "sha256": "67a871f90c5cd2b6839a75af38ac8c9ce58ed50f417f19abb179105db514f5f9"
+        },
+        {
+          "path": "burning.lua",
+          "bytes": 1319,
+          "sha256": "14989c6b1babe5de5ac4465c7b567c15ec12384b4cd5bab1587d7ea18fe2a90a"
+        },
+        {
+          "path": "burning.prefab.ron",
+          "bytes": 2180,
+          "sha256": "14643ee3bc15891d59fc44125fc6f07553a2f4eb13cfc4d33f19107901f1044d"
+        },
+        {
+          "path": "burning.wav",
+          "bytes": 176444,
+          "sha256": "9f26fd4d659077062bf92a7e5bc26386cad7fe2370e76730737d659b89992970"
+        },
+        {
+          "path": "charge.material.ron",
+          "bytes": 97,
+          "sha256": "0b6f0992654ab19c95f7899f603c72eb284ecd1b3b626e8e22e1bfbf706d6bae"
+        },
+        {
+          "path": "charge.prefab.ron",
+          "bytes": 1483,
+          "sha256": "754a98eac8f4c83f26bb7a10876ba17709a99aa59b862946431111d6c9de84e2"
+        },
+        {
+          "path": "fire.lua",
+          "bytes": 8914,
+          "sha256": "3eb8ccc2b5fcbca78b1845b6db43c33767d7370561472a9aafb23a97d074a177"
+        },
+        {
+          "path": "flash.lua",
+          "bytes": 649,
+          "sha256": "3a5640fd909b897d0eea546c43a71980a9bfcf16659526692f3f19231b58e404"
+        },
+        {
+          "path": "flash.prefab.ron",
+          "bytes": 279,
+          "sha256": "0f16ea4f352555c08d401dd0b6f13940dc5455de14a767a6ee742aa8fb2ca27b"
+        },
+        {
           "path": "gun.lua",
-          "bytes": 5069,
-          "sha256": "2ad7eb5417d17ea4aebb9e6d6964c92fa5c7b6b455c836446ffed19babf32c3b"
+          "bytes": 4786,
+          "sha256": "bf4ea3986feb51a8b1e59596703ac20225fc5ec686b313b8523962f63e74e3ce"
+        },
+        {
+          "path": "gun.material.ron",
+          "bytes": 107,
+          "sha256": "624b5efe4d9b5d016bdbd9e46e43dcc69ce2ece6750514cc841022156f89129a"
         },
         {
           "path": "gun.prefab.ron",
-          "bytes": 324,
-          "sha256": "26546529debe6acc827adfbfce987c6f65e1507591a14007a7188f6b82bfe021"
+          "bytes": 498,
+          "sha256": "c093d86a4ed1269e1e536234b4ee38a025ca28315a08ef10cacd073fedb0963d"
+        },
+        {
+          "path": "gun.wgsl",
+          "bytes": 296,
+          "sha256": "9b15e684ea1651015896724d6664fd8a21f828a1d0c494d4b9813a1ceae97c60"
+        },
+        {
+          "path": "heat_beam.glb",
+          "bytes": 58912,
+          "sha256": "3ac162be926d49ab4e93bf12ba6b4b0938629aba46c1fb706040af8bb941c11e"
+        },
+        {
+          "path": "heat_beam.prefab.ron",
+          "bytes": 3520,
+          "sha256": "132c87a0cf2bc147cbb10589fc775bd400dfde0bd3e744f8857d1c413ff5e8f7"
+        },
+        {
+          "path": "heat_beam.wav",
+          "bytes": 176444,
+          "sha256": "748ee2cd74c8f40ec854bc0aeace5c521f42b435d44be7cc9817c5c3f094a39c"
+        },
+        {
+          "path": "kinds.lua",
+          "bytes": 1043,
+          "sha256": "e371722319057f094dda3d7d30bc3c30c931826f349b004e6b7eea48e5f70609"
+        },
+        {
+          "path": "laser.glb",
+          "bytes": 82804,
+          "sha256": "55efa4c5b754535775373ff308ab09bfa41cb8fcf7c0a5119bd0cfcf46def505"
+        },
+        {
+          "path": "laser.prefab.ron",
+          "bytes": 3516,
+          "sha256": "ea047ba5d8d55689dc56cea54fb0f77d68f149af5b80f16b9cbe95a6ed62ceba"
+        },
+        {
+          "path": "laser.wav",
+          "bytes": 176444,
+          "sha256": "0acc32eef0e463c8e3f7657146ba7b3246ce84b6181891d1cee5cdea14de89d8"
         },
         {
           "path": "melt-gun.prefab.ron",
-          "bytes": 1875,
-          "sha256": "cd050bba89c78e1d278f2c5f2968bf8c94ef43fa2b126259b57ab28200e24af6"
+          "bytes": 1924,
+          "sha256": "8f2e6c0e8fdeb1b6de1ea110c5ee79806e70e035e99dcc2edd63ab89d8f0edc3"
+        },
+        {
+          "path": "plasma.glb",
+          "bytes": 68872,
+          "sha256": "c0fa3d2e94ab0798c447bfa197237fccddc18badddb5c91ce48961c942bc5ca0"
+        },
+        {
+          "path": "plasma.wav",
+          "bytes": 22094,
+          "sha256": "83ef519ca955769f0731292ea66735ce390db52250e205def579f569a6a1ef9b"
         },
         {
           "path": "screen.prefab.ron",
@@ -2450,26 +2575,51 @@
           "sha256": "6df11898a4c561e10bf044db141ecdbc4362a60b7b57595c0fadf6b16b27599d"
         },
         {
+          "path": "shot.lua",
+          "bytes": 1882,
+          "sha256": "3dc904691b688950635e287b8499249a625cb28ee6ff3939651e297db605833c"
+        },
+        {
           "path": "stand.lua",
-          "bytes": 1067,
-          "sha256": "83ddd4a424fc7a0b4daff4e095a5d0c03ddeba5c088253597307584d16649abb"
+          "bytes": 936,
+          "sha256": "6b8de6fad98600864b948ec6eabdbdca9d557c4f5b6b77abecf2507f1abca94a"
         },
         {
           "path": "taken.wav",
           "bytes": 41938,
           "sha256": "db874b7ffc7b2853d5acf04d6ff84cb6054297e502051a92575a0e6288a74f3e"
+        },
+        {
+          "path": "thermite.glb",
+          "bytes": 72856,
+          "sha256": "8a52f52725d721a3ca138b0c2e021d17edac36231be8c2d16540bd16c6fc70b6"
+        },
+        {
+          "path": "thermite.wav",
+          "bytes": 19888,
+          "sha256": "1e76ab60fc1ae538236ccba7ed0460b634dfc430c1b73e4f5d9c556452de3175"
+        },
+        {
+          "path": "tools.lua",
+          "bytes": 3670,
+          "sha256": "6a395e3410a3aaf954168a4abcd3d3da466ba0c02a51270e446cff49012397c2"
+        },
+        {
+          "path": "weapon.prefab.ron",
+          "bytes": 457,
+          "sha256": "85474176058974c8bd5138056ad4f49de68d44973b08592840117327bd07f02c"
         }
       ],
       "pictures": [
         {
           "path": "stylized.jpg",
-          "bytes": 17670,
-          "sha256": "e88ee910125c0bb55ee05e1cdc3b0194130e2c4440029bbfc9569b816ca3271d"
+          "bytes": 17666,
+          "sha256": "56c2d8191575eb722aadf1e2746ae1a8972931c0ba22ca46dfef0738e33fcfb7"
         },
         {
           "path": "low_poly.jpg",
-          "bytes": 15640,
-          "sha256": "c2031b3b7331ea027aed994a9408f33c3557c2711e6ba71dbbfd57d47da75d3b"
+          "bytes": 15643,
+          "sha256": "c3f00219fea1a1d2f9331a89047cd29005d3e6f13b612ce66f6a4633633dab8b"
         }
       ]
     },

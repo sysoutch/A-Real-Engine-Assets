@@ -1,9 +1,11 @@
--- One gun that melts in four ways. It holds itself: in front of the camera when
+-- One gun that melts in four ways. fire.lua fires it, and this holds it: in front of the camera when
 -- the game looks through the player's eyes, and else in the player's right hand.
 -- Everything with the component Meltable melts.
 --
 -- Mouse: left button. Keys: 1 to 4, and Q for the next way. Gamepad: right
 -- trigger, and Y. Fingers: the buttons that it brings along.
+local part = require("library/melt-gun/tools").part
+
 local Gun = {
 	who = "Player", -- who holds it
 	aim_at_mouse = true, -- while the mouse is free, as in games seen from above
@@ -13,10 +15,10 @@ local Gun = {
 }
 
 local KINDS = {
-	{ kind = "HeatBeam", look = "heat beam", name = "Heat beam" },
-	{ kind = "Laser", look = "cutting laser", name = "Cutting laser" },
-	{ kind = "Plasma", look = "plasma cannon", name = "Plasma cannon" },
-	{ kind = "Thermite", look = "thermite launcher", name = "Thermite launcher" },
+	{ kind = "heat beam", name = "Heat beam" },
+	{ kind = "laser", name = "Cutting laser" },
+	{ kind = "plasma", name = "Plasma cannon" },
+	{ kind = "thermite", name = "Thermite launcher" },
 }
 local AT_EYES = vec(0.2, -0.17, -0.42)
 local IN_HAND = vec(0.3, -0.12, -0.45)
@@ -24,15 +26,6 @@ local HAND_SIZE = 1.5 -- larger from afar
 local GRIP = vec(0, -0.05, 0.06)
 local NEAR = 1.3 -- meters from the player to a camera that is in their eyes
 local FAINT = 0.45
-
--- The part of an object that has this name.
-local function part(object, name)
-	for _, child in ipairs(object.children) do
-		if child.name == name then
-			return child
-		end
-	end
-end
 
 -- The figure with hands inside of an object, if there is one.
 local function figure(object)
@@ -49,6 +42,7 @@ end
 
 function Gun:start()
 	self.raise = 1
+	self.trigger = self.entity:script("fire")
 	if self.screen then
 		self.shown = spawn("library/melt-gun/screen.prefab.ron")
 		self.shown.parent = self.entity -- goes when the gun goes
@@ -61,9 +55,7 @@ end
 function Gun:choose(number)
 	self.kind = (number - 1) % #KINDS + 1
 	local chosen = KINDS[self.kind]
-	self.entity:set("MeltWeapon", { kind = chosen.kind })
-	self.aim = nil
-	self.entity:set("MeshRenderer", { mesh = chosen.look, material = chosen.look })
+	self.trigger:choose(chosen.kind)
 	self.raise = 1
 	if self.screen then
 		part(self.shown, "Way").text = chosen.name
@@ -109,7 +101,7 @@ function Gun:update(dt)
 	if self.screen then
 		local fingers = input.touch()
 		part(self.shown, "Touch").visible = fingers
-		melt.hold(self.entity, fingers and self.fire.held)
+		self.trigger:hold(fingers and self.fire.held)
 		for _, slot in ipairs(self.slots) do
 			part(slot, "Key").visible = not fingers
 		end
@@ -120,10 +112,9 @@ end
 -- At the middle of the screen, or at the mouse if that is what the player moves.
 function Gun:aims(through_eyes)
 	local free = self.aim_at_mouse and not through_eyes and not input.mouse_locked() and not input.touch()
-	local aim = free and "Mouse" or "View"
-	if self.aim ~= aim then
-		self.aim = aim
-		self.entity:set("MeltWeapon", { aim = aim })
+	local aim = free and "mouse" or "view"
+	if self.trigger.aim ~= aim or self.free ~= free then
+		self.trigger.aim, self.free = aim, free
 		if self.screen then
 			part(self.shown, "Crosshair").visible = not free
 		end
@@ -155,7 +146,7 @@ function Gun:hold(camera, player, dt)
 	else
 		self.entity.scale = vec(HAND_SIZE, HAND_SIZE, HAND_SIZE)
 		self.entity.position = IN_HAND - low
-		local target = melt.target(self.entity)
+		local target = self.trigger.target
 		if target then
 			self.entity:look_at(target.point)
 		else

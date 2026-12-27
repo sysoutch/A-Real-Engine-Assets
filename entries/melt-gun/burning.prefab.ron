@@ -1,0 +1,36 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Burning thermite"),
+            components: {
+                "PointLight": (color: (1, 0.45, 0.17), intensity: 9, range: 7),
+                "AudioSource": (sound: "library/melt-gun/burning.wav", volume: 0.56, looping: true, paused: false),
+                "Scripts": [(file: "library/melt-gun/burning.lua")],
+            },
+        ),
+        (
+            name: Some("Sparks"),
+            parent: Some(0),
+            components: {
+                "Transform": (rotation: (-0.7071, 0, 0, 0.7071)),
+                "ParticleEmitter": (settings: (rate: 220, max_particles: 400, shape: Cone(angle: 0.6, radius: 0.05), lifetime: (min: 0.4, max: 1.1), speed: (min: 2, max: 7), gravity: (0, -12, 0), size: (min: 0.018, max: 0.045), stretch: 0.045, color: [(0, (1, 0.79, 0.32, 1)), (0.6, (1, 0.346, 0.13, 1)), (1, (1, 0.05, 0.003, 0))], brightness: (min: 1.5, max: 3.5), blend: Additive)),
+            },
+        ),
+        (
+            name: Some("Glow"),
+            parent: Some(0),
+            components: {
+                "ParticleEmitter": (settings: (rate: 50, prewarm: 0.1, max_particles: 12, space: Local, lifetime: (min: 0.09, max: 0.09), speed: (min: 0, max: 0), size: (min: 0.44, max: 0.632), rotation: (min: 0, max: 6.283), color: [(0, (1, 0.69, 0.38, 0)), (0.3, (1, 0.69, 0.38, 0.5)), (1, (1, 0.69, 0.38, 0))], brightness: (min: 4, max: 4), blend: Additive)),
+            },
+        ),
+        (
+            name: Some("Smoke"),
+            parent: Some(0),
+            components: {
+                "Transform": (rotation: (-0.7071, 0, 0, 0.7071)),
+                "ParticleEmitter": (settings: (rate: 14, max_particles: 70, shape: Sphere(radius: 0.12), lifetime: (min: 1.8, max: 3.4), speed: (min: 0.1, max: 0.4), wind: (0.18, 1.1, 0), drag: 2, turbulence: 0.5, size: (min: 0.315, max: 0.63), size_curve: [(0, 0.5), (1, 2.6)], rotation: (min: 0, max: 6.283), spin: (min: -0.5, max: 0.5), picture: Cloud, color: [(0, (0.4, 0.4, 0.4, 0)), (0.15, (0.4, 0.4, 0.4, 0.5)), (1, (0.56, 0.56, 0.56, 0))], brightness: (min: 0.7, max: 1.1), soft: 0.4, light: [(0, 0.8)])),
+            },
+        ),
+    ],
+)

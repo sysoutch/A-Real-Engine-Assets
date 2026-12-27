@@ -4,9 +4,14 @@
         (
             name: Some("Melt Gun in hand"),
             components: {
-                "MeshRenderer": (mesh: "heat beam", material: "heat beam"),
-                "MeltWeapon": (),
-                "Scripts": [(file: "library/melt-gun/gun.lua")],
+                "Scripts": [(file: "library/melt-gun/gun.lua"), (file: "library/melt-gun/fire.lua")],
+            },
+        ),
+        (
+            name: Some("Gun"),
+            parent: Some(0),
+            components: {
+                "MeshRenderer": (mesh: "library/melt-gun/heat_beam.glb#gun", material: "library/melt-gun/gun.material.ron"),
             },
         ),
     ],

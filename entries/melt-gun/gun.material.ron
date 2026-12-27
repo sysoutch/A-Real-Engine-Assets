@@ -1,0 +1,1 @@
+(surface: Lit, color: (1, 1, 1, 1), params: (0.35, 0.42, 1, 0), shader: Some("library/melt-gun/gun.wgsl"))
