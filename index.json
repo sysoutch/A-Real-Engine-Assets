@@ -1910,6 +1910,203 @@
       ]
     },
     {
+      "id": "inventory",
+      "card": {
+        "name": "Inventory",
+        "about": "A window with slots for what the player finds, and a quick bar. Pick up, stack, move, split, use and drop things, and save them. Works in 2D and 3D, with mouse, keys, gamepad and fingers.",
+        "kind": "Systems",
+        "tags": [
+          "inventory",
+          "items",
+          "backpack",
+          "quick-bar",
+          "loot",
+          "pickup",
+          "rpg",
+          "survival",
+          "interface",
+          "save"
+        ],
+        "author": "A Real Engine",
+        "license": "CC0-1.0",
+        "code_license": "MIT",
+        "version": 1,
+        "engine": "0.7.0",
+        "main": "inventory.prefab.ron",
+        "needs": [],
+        "pictured": true
+      },
+      "files": [
+        {
+          "path": "bag.lua",
+          "bytes": 4014,
+          "sha256": "c8150b0752622229c03f894397655964bbf018947a1d0b853a4638bc5076eb51"
+        },
+        {
+          "path": "bag.ts",
+          "bytes": 3936,
+          "sha256": "ae04833d93e7f66c5536ac2b83b0374a045464c856e626a668456353bd5f1769"
+        },
+        {
+          "path": "bark.material.ron",
+          "bytes": 92,
+          "sha256": "d92120c99f3ada1deaae613a26ea23bfadb3d8dd1cef2bf18e52a01600e76d3d"
+        },
+        {
+          "path": "bread.prefab.ron",
+          "bytes": 1257,
+          "sha256": "4c827732dbfb18a27d9e2ff213e6b791ab1f83abfa581ca15b3b0948b0c4b8ff"
+        },
+        {
+          "path": "cloth.material.ron",
+          "bytes": 89,
+          "sha256": "8adeb81429a2bc5036e0b531d7c0c9a0e280a1687ed6206fa459ce4fac95215c"
+        },
+        {
+          "path": "cork.material.ron",
+          "bytes": 90,
+          "sha256": "8e61e012adbfcde6f15a1be42e51a643c31aa7440b20433382b64e4410e22b23"
+        },
+        {
+          "path": "crust.material.ron",
+          "bytes": 90,
+          "sha256": "93360e052f263ecdde671688e483f437268e3445c689414584d22e7336177336"
+        },
+        {
+          "path": "drop.wav",
+          "bytes": 12832,
+          "sha256": "c3bdfa7124e18df3d27a573fbf75e4702b00b702f245600d3e7172458d962697"
+        },
+        {
+          "path": "ember.material.ron",
+          "bytes": 92,
+          "sha256": "8efecca9798156cb1686b32355e755de72028bbd6077b3d8b65b16d9e67bed66"
+        },
+        {
+          "path": "herb.prefab.ron",
+          "bytes": 1577,
+          "sha256": "32472636134fcd2c9ca836d15bc59c9169d46dc4506e0c09d58b73dbe69addb8"
+        },
+        {
+          "path": "inventory-typescript.prefab.ron",
+          "bytes": 2054,
+          "sha256": "3eb9b8f3a6b9c6c1b1dca59ec6ec9f26cf5f3dc9aafbe11ef7dcb40856671a44"
+        },
+        {
+          "path": "inventory.lua",
+          "bytes": 22223,
+          "sha256": "da557156ab6c14c310ca0c726c129f7d048ac72400ae45c32257b97b58581b20"
+        },
+        {
+          "path": "inventory.prefab.ron",
+          "bytes": 1954,
+          "sha256": "e1cfaac268dc7e78e726bba55164d9fa567c8fb2a775bd186973ef65dbd7b804"
+        },
+        {
+          "path": "inventory.ts",
+          "bytes": 24103,
+          "sha256": "aad2dc5208ef9a99df94687ad5ac09c5500aaf602be4c86332dcce000eccfd4b"
+        },
+        {
+          "path": "iron.material.ron",
+          "bytes": 91,
+          "sha256": "dd788f1b3be5faaffab4d46674ad9b78b3a07da3959cac7342327b987c2ddec1"
+        },
+        {
+          "path": "item.lua",
+          "bytes": 653,
+          "sha256": "5c419d8197e986fe9bde8ace418e5a39aa4f2d776f01c6123ad33ce2a49da1c2"
+        },
+        {
+          "path": "items.prefab.ron",
+          "bytes": 2535,
+          "sha256": "658c1d167c9a6326a13d6cb1332a12e3d55e3b19cdcfac022263169db6d3cd2e"
+        },
+        {
+          "path": "key.prefab.ron",
+          "bytes": 1496,
+          "sha256": "1c9ff96c6e0cd91d5b9b405708852e716f3eba4d75895fa5af1e985562dc86c9"
+        },
+        {
+          "path": "leaf.material.ron",
+          "bytes": 90,
+          "sha256": "c54ac4534a58a37f33cbff1904d2f9265e53abbd92392e18bcf273e253381605"
+        },
+        {
+          "path": "log.prefab.ron",
+          "bytes": 948,
+          "sha256": "6f629c3d696dfdd0328011a1995190d07c64cab88ffb393e79d7a7e4552c0981"
+        },
+        {
+          "path": "pickup.lua",
+          "bytes": 2629,
+          "sha256": "26c178453891c5b1192185026caaf9522b34a9ab7e119817740069da73b4b649"
+        },
+        {
+          "path": "pickup.prefab.ron",
+          "bytes": 1131,
+          "sha256": "40c0976867a5bc1e312a27b67943025e891a645dbe8e7731d78a6dbecfa64114"
+        },
+        {
+          "path": "potion.prefab.ron",
+          "bytes": 1194,
+          "sha256": "248ddbcfa78fc0b67e99e4540bb19094f60db21ce0cc30adcb63691fdbb2b7b1"
+        },
+        {
+          "path": "red.material.ron",
+          "bytes": 90,
+          "sha256": "ae56a96bd5d85e94b15a9e8d6c3f491e17ee9d11ed93da28a1f8331c0a37ca6a"
+        },
+        {
+          "path": "screen.prefab.ron",
+          "bytes": 10479,
+          "sha256": "c9e687bea559828b99f260afb10debec2cbe237ef7cea7c7426fc569d425da2b"
+        },
+        {
+          "path": "sign.prefab.ron",
+          "bytes": 256,
+          "sha256": "aa35abea0f8b45a508db5243d1d2505082bdf3c8b7bd2b56c31b72a1375890bf"
+        },
+        {
+          "path": "slot.prefab.ron",
+          "bytes": 1117,
+          "sha256": "4b75abb1991ce368d520cea061a42ad89cca96032183a30f50ad0daad67006bb"
+        },
+        {
+          "path": "taken.wav",
+          "bytes": 38188,
+          "sha256": "a000bbd00f22125861dcac26117d2925c3e42e553c116f75b91f9e72f61f0fbd"
+        },
+        {
+          "path": "torch.prefab.ron",
+          "bytes": 880,
+          "sha256": "e3e8ab9c0c35db365bbba6a307a63e9dac2ed391f70edbb946c98a39942a36ab"
+        },
+        {
+          "path": "use.wav",
+          "bytes": 41938,
+          "sha256": "db874b7ffc7b2853d5acf04d6ff84cb6054297e502051a92575a0e6288a74f3e"
+        },
+        {
+          "path": "wood.material.ron",
+          "bytes": 88,
+          "sha256": "e13b569b78167300b7bd35e85ce85b3bb5587c8d3223bbb9a0ab8e663742b327"
+        }
+      ],
+      "pictures": [
+        {
+          "path": "stylized.jpg",
+          "bytes": 37069,
+          "sha256": "99c607df8d51facdd0de8bca1341da73e5f21f2afcaf40bb788aa207efe6fd2e"
+        },
+        {
+          "path": "low_poly.jpg",
+          "bytes": 36002,
+          "sha256": "26557a762ef0c3233f5efcc522fa12b87e10aa8e760e4497748e8a3e401a49ef"
+        }
+      ]
+    },
+    {
       "id": "jet",
       "card": {
         "name": "Jet",

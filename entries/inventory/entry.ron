@@ -1,0 +1,12 @@
+(
+    name: "Inventory",
+    about: "A window with slots for what the player finds, and a quick bar. Pick up, stack, move, split, use and drop things, and save them. Works in 2D and 3D, with mouse, keys, gamepad and fingers.",
+    kind: Systems,
+    tags: ["inventory", "items", "backpack", "quick-bar", "loot", "pickup", "rpg", "survival", "interface", "save"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.7.0",
+    main: "inventory.prefab.ron",
+    pictured: true,
+)
