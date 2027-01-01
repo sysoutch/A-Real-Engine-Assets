@@ -1,0 +1,11 @@
+(
+    name: "Rope bridge",
+    about: "Boards between two ropes. Set how long it is, how much it hangs and how many boards fell out.",
+    kind: Things,
+    tags: ["geometry", "nodes", "procedural", "bridge", "rope", "wood", "jungle"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.7.0",
+    main: "rope-bridge.prefab.ron",
+)

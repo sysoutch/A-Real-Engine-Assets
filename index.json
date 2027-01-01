@@ -3140,6 +3140,59 @@
       ]
     },
     {
+      "id": "pipe",
+      "card": {
+        "name": "Pipe",
+        "about": "With joints and bolts, along a line whose points you drag in the scene. Set how thick it is.",
+        "kind": "Things",
+        "tags": [
+          "geometry",
+          "nodes",
+          "procedural",
+          "pipe",
+          "metal",
+          "factory",
+          "water"
+        ],
+        "author": "A Real Engine",
+        "license": "CC0-1.0",
+        "code_license": "MIT",
+        "version": 1,
+        "engine": "0.7.0",
+        "main": "pipe.prefab.ron",
+        "needs": []
+      },
+      "files": [
+        {
+          "path": "pipe.geometry.ron",
+          "bytes": 3769,
+          "sha256": "13a6dec5dbbbc9b28095da1f9ba328ec0abbf14fa77398f9edc9c7b6c45f3d59"
+        },
+        {
+          "path": "pipe.prefab.ron",
+          "bytes": 295,
+          "sha256": "c95275343df0631660f9760802970710c1dd5536aee7f64bbee520b48ee77f8e"
+        },
+        {
+          "path": "surface.material.ron",
+          "bytes": 85,
+          "sha256": "3e5bc08137c9a94876123450a85e5efd0fccb49b5b3f5fe5a2f66a1b54f001c6"
+        }
+      ],
+      "pictures": [
+        {
+          "path": "stylized.jpg",
+          "bytes": 15872,
+          "sha256": "e8eca667decde609023fa281d6f5ce8f0ad36d6bf225929dffddc437b1e5fbdd"
+        },
+        {
+          "path": "low_poly.jpg",
+          "bytes": 15962,
+          "sha256": "d864fb09e8d60c7bf3c90cf2e68204a027c24f6d37a110aa2c31ab50fa020a69"
+        }
+      ]
+    },
+    {
       "id": "pirate-ship",
       "card": {
         "name": "Pirate ship",
@@ -3556,6 +3609,112 @@
           "path": "low_poly.jpg",
           "bytes": 13219,
           "sha256": "f5c8a0c2942004b432561abe41898e782bf9d2eb90f8ef8c565ab38a967cdbea"
+        }
+      ]
+    },
+    {
+      "id": "rope-bridge",
+      "card": {
+        "name": "Rope bridge",
+        "about": "Boards between two ropes. Set how long it is, how much it hangs and how many boards fell out.",
+        "kind": "Things",
+        "tags": [
+          "geometry",
+          "nodes",
+          "procedural",
+          "bridge",
+          "rope",
+          "wood",
+          "jungle"
+        ],
+        "author": "A Real Engine",
+        "license": "CC0-1.0",
+        "code_license": "MIT",
+        "version": 1,
+        "engine": "0.7.0",
+        "main": "rope-bridge.prefab.ron",
+        "needs": []
+      },
+      "files": [
+        {
+          "path": "rope-bridge.geometry.ron",
+          "bytes": 7843,
+          "sha256": "10411db0110ae0944c2e9953e94ded2773483221e8ed27b73335cf391f718cec"
+        },
+        {
+          "path": "rope-bridge.prefab.ron",
+          "bytes": 323,
+          "sha256": "a1a3f6741045cfd4f596cbabc1b93607674fde49d8e4817278207303f62786f5"
+        },
+        {
+          "path": "surface.material.ron",
+          "bytes": 82,
+          "sha256": "8414424e1e545decdd8fcbea7fc32e5124a9485836b9a1e7b44de409816ffbf8"
+        }
+      ],
+      "pictures": [
+        {
+          "path": "stylized.jpg",
+          "bytes": 23082,
+          "sha256": "10c97531cbf99573961d0bbfa99194e7f75b3bf4490e207cf5bd82c8fe66c980"
+        },
+        {
+          "path": "low_poly.jpg",
+          "bytes": 23256,
+          "sha256": "f36e97fd31f1b73a4a00c48dee80a49a73074c743fd43890336592986d6b8677"
+        }
+      ]
+    },
+    {
+      "id": "round-tower",
+      "card": {
+        "name": "Round tower",
+        "about": "Rows of stones with a door and battlements. Set how high and how wide it is.",
+        "kind": "Things",
+        "tags": [
+          "geometry",
+          "nodes",
+          "procedural",
+          "tower",
+          "castle",
+          "stone",
+          "fortress"
+        ],
+        "author": "A Real Engine",
+        "license": "CC0-1.0",
+        "code_license": "MIT",
+        "version": 1,
+        "engine": "0.7.0",
+        "main": "round-tower.prefab.ron",
+        "needs": []
+      },
+      "files": [
+        {
+          "path": "round-tower.geometry.ron",
+          "bytes": 11092,
+          "sha256": "928d341d294c219f92349ba8eaf7a664666d18de4393e95b80fff3a98ec9c085"
+        },
+        {
+          "path": "round-tower.prefab.ron",
+          "bytes": 323,
+          "sha256": "d2ea3c1564872094fcbd28758ac641ab04980d7e753e3247cadba232e6d7e7ab"
+        },
+        {
+          "path": "surface.material.ron",
+          "bytes": 82,
+          "sha256": "8414424e1e545decdd8fcbea7fc32e5124a9485836b9a1e7b44de409816ffbf8"
+        }
+      ],
+      "pictures": [
+        {
+          "path": "stylized.jpg",
+          "bytes": 17041,
+          "sha256": "6bcf7bd8e2eae665d2ff88219a9325534bec3ca73c53e89e6bb78fb16a922623"
+        },
+        {
+          "path": "low_poly.jpg",
+          "bytes": 17700,
+          "sha256": "b0decb2339ccafc4368dd44585140f4eb6e22907bd06289bb555d7a941cbcbb2"
         }
       ]
     },
@@ -4288,6 +4447,59 @@
       ]
     },
     {
+      "id": "stairs",
+      "card": {
+        "name": "Wooden stairs",
+        "about": "With a railing on both sides. Set how many steps there are, and how wide, high and deep they are.",
+        "kind": "Things",
+        "tags": [
+          "geometry",
+          "nodes",
+          "procedural",
+          "stairs",
+          "steps",
+          "wood",
+          "house"
+        ],
+        "author": "A Real Engine",
+        "license": "CC0-1.0",
+        "code_license": "MIT",
+        "version": 1,
+        "engine": "0.7.0",
+        "main": "stairs.prefab.ron",
+        "needs": []
+      },
+      "files": [
+        {
+          "path": "stairs.geometry.ron",
+          "bytes": 9103,
+          "sha256": "99beff119e4d264b1f09e71585978433c6b07fe24fa7bb36b9c7e8b7899259f5"
+        },
+        {
+          "path": "stairs.prefab.ron",
+          "bytes": 310,
+          "sha256": "d230e94af5f722926528ac27d76abe6644649da7bfeabba4efce72ad3ed3fbf0"
+        },
+        {
+          "path": "surface.material.ron",
+          "bytes": 82,
+          "sha256": "8414424e1e545decdd8fcbea7fc32e5124a9485836b9a1e7b44de409816ffbf8"
+        }
+      ],
+      "pictures": [
+        {
+          "path": "stylized.jpg",
+          "bytes": 18736,
+          "sha256": "3ce6ad61bb8f56d447cf7c67aedd70a3b4851082979a58fa4e97ccbf1ad6933a"
+        },
+        {
+          "path": "low_poly.jpg",
+          "bytes": 18577,
+          "sha256": "f8f9b53bfd13dbf0b89039b2906adb49832dd7eb431d2719db417143c0a9abc4"
+        }
+      ]
+    },
+    {
       "id": "steam",
       "card": {
         "name": "Steam",
@@ -4419,6 +4631,59 @@
         }
       ],
       "pictures": []
+    },
+    {
+      "id": "stone-wall",
+      "card": {
+        "name": "Dry stone wall",
+        "about": "Stones in rows along a line whose points you drag in the scene. Set its height, and another seed gives other stones.",
+        "kind": "Things",
+        "tags": [
+          "geometry",
+          "nodes",
+          "procedural",
+          "wall",
+          "stone",
+          "farm",
+          "castle"
+        ],
+        "author": "A Real Engine",
+        "license": "CC0-1.0",
+        "code_license": "MIT",
+        "version": 1,
+        "engine": "0.7.0",
+        "main": "stone-wall.prefab.ron",
+        "needs": []
+      },
+      "files": [
+        {
+          "path": "stone-wall.geometry.ron",
+          "bytes": 9725,
+          "sha256": "2a9cdeb61949d499c8ca7477e29120537e9d326c39a5e13bcc3c71a7ff4990eb"
+        },
+        {
+          "path": "stone-wall.prefab.ron",
+          "bytes": 323,
+          "sha256": "09922a4a80a51377d64e51f5e1d0f3938103824dcc72bff181c16bbee9c1eb87"
+        },
+        {
+          "path": "surface.material.ron",
+          "bytes": 82,
+          "sha256": "8414424e1e545decdd8fcbea7fc32e5124a9485836b9a1e7b44de409816ffbf8"
+        }
+      ],
+      "pictures": [
+        {
+          "path": "stylized.jpg",
+          "bytes": 13273,
+          "sha256": "bd66a7bccbd2fa07820ee1ef4c8fd2b7a09705be5c880638e24b472f6d1ba6d1"
+        },
+        {
+          "path": "low_poly.jpg",
+          "bytes": 13985,
+          "sha256": "1690797552d7fc5b9b371f1c0a4bb4474183a240ca1bf7986faf18b909625925"
+        }
+      ]
     },
     {
       "id": "stunt-plane",
@@ -4930,6 +5195,59 @@
         }
       ],
       "pictures": []
+    },
+    {
+      "id": "wooden-fence",
+      "card": {
+        "name": "Wooden fence",
+        "about": "Follows a line whose points you drag in the scene. Set its height, its color and how far apart the posts are.",
+        "kind": "Things",
+        "tags": [
+          "geometry",
+          "nodes",
+          "procedural",
+          "fence",
+          "wood",
+          "farm",
+          "garden"
+        ],
+        "author": "A Real Engine",
+        "license": "CC0-1.0",
+        "code_license": "MIT",
+        "version": 1,
+        "engine": "0.7.0",
+        "main": "wooden-fence.prefab.ron",
+        "needs": []
+      },
+      "files": [
+        {
+          "path": "surface.material.ron",
+          "bytes": 82,
+          "sha256": "8414424e1e545decdd8fcbea7fc32e5124a9485836b9a1e7b44de409816ffbf8"
+        },
+        {
+          "path": "wooden-fence.geometry.ron",
+          "bytes": 4607,
+          "sha256": "b1c15a60f122401c5fd4363e6d094e47427ce0ec2fe44e8cc61face737ea5370"
+        },
+        {
+          "path": "wooden-fence.prefab.ron",
+          "bytes": 327,
+          "sha256": "d898447911b32b37f0b15ee55d87b78c3d891ebc3fd2d3495d2be2600f06fadd"
+        }
+      ],
+      "pictures": [
+        {
+          "path": "stylized.jpg",
+          "bytes": 15257,
+          "sha256": "fccb34e37bed5dd5ee8c6bdfb6b661ad460fbdd3382abb50001f9b616e2c65d3"
+        },
+        {
+          "path": "low_poly.jpg",
+          "bytes": 15370,
+          "sha256": "d88f198bf440a42dcaec00568dcf45c76e121266a1218687d299c5b4c60ef512"
+        }
+      ]
     }
   ]
 }

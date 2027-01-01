@@ -1,0 +1,12 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Dry stone wall"),
+            components: {
+                "GeometryNodes": (file: "library/stone-wall/stone-wall.geometry.ron", material: "library/stone-wall/surface.material.ron"),
+                "MeshCollider": (),
+            },
+        ),
+    ],
+)

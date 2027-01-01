@@ -1,0 +1,11 @@
+(
+    name: "Round tower",
+    about: "Rows of stones with a door and battlements. Set how high and how wide it is.",
+    kind: Things,
+    tags: ["geometry", "nodes", "procedural", "tower", "castle", "stone", "fortress"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.7.0",
+    main: "round-tower.prefab.ron",
+)

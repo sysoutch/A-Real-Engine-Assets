@@ -1,0 +1,12 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Pipe"),
+            components: {
+                "GeometryNodes": (file: "library/pipe/pipe.geometry.ron", material: "library/pipe/surface.material.ron"),
+                "MeshCollider": (),
+            },
+        ),
+    ],
+)

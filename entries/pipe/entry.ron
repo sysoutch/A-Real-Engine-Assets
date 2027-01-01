@@ -1,0 +1,11 @@
+(
+    name: "Pipe",
+    about: "With joints and bolts, along a line whose points you drag in the scene. Set how thick it is.",
+    kind: Things,
+    tags: ["geometry", "nodes", "procedural", "pipe", "metal", "factory", "water"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.7.0",
+    main: "pipe.prefab.ron",
+)

@@ -1,0 +1,11 @@
+(
+    name: "Dry stone wall",
+    about: "Stones in rows along a line whose points you drag in the scene. Set its height, and another seed gives other stones.",
+    kind: Things,
+    tags: ["geometry", "nodes", "procedural", "wall", "stone", "farm", "castle"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.7.0",
+    main: "stone-wall.prefab.ron",
+)

@@ -1,0 +1,12 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Round tower"),
+            components: {
+                "GeometryNodes": (file: "library/round-tower/round-tower.geometry.ron", material: "library/round-tower/surface.material.ron"),
+                "MeshCollider": (),
+            },
+        ),
+    ],
+)

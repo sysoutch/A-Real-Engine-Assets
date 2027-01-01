@@ -1,0 +1,11 @@
+(
+    name: "Wooden fence",
+    about: "Follows a line whose points you drag in the scene. Set its height, its color and how far apart the posts are.",
+    kind: Things,
+    tags: ["geometry", "nodes", "procedural", "fence", "wood", "farm", "garden"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.7.0",
+    main: "wooden-fence.prefab.ron",
+)

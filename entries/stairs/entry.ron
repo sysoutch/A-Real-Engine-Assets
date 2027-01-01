@@ -1,0 +1,11 @@
+(
+    name: "Wooden stairs",
+    about: "With a railing on both sides. Set how many steps there are, and how wide, high and deep they are.",
+    kind: Things,
+    tags: ["geometry", "nodes", "procedural", "stairs", "steps", "wood", "house"],
+    author: "A Real Engine",
+    license: "CC0-1.0",
+    version: 1,
+    engine: "0.7.0",
+    main: "stairs.prefab.ron",
+)

@@ -1,0 +1,12 @@
+(
+    version: 1,
+    entities: [
+        (
+            name: Some("Wooden stairs"),
+            components: {
+                "GeometryNodes": (file: "library/stairs/stairs.geometry.ron", material: "library/stairs/surface.material.ron"),
+                "MeshCollider": (),
+            },
+        ),
+    ],
+)
